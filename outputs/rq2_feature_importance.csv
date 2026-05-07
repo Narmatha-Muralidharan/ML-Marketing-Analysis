@@ -1,0 +1,9 @@
+Feature,Importance
+avg_reco_score,0.1706597334887253
+base_cart_value,0.15579994279482304
+avg_reco_price_ratio,0.14838480913072505
+avg_reco_popularity,0.13895372837018866
+user_avg_order_value,0.13606968499941158
+session_engagement_score,0.13430982746984438
+user_order_frequency_30d,0.07974276821704453
+base_cart_item_count,0.03607950552923752
